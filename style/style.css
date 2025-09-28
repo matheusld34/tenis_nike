@@ -1,1 +1,17 @@
 @import "tailwindcss";
+@theme {
+  --animate-fade-in-scale: fade-in-scale 0.3s ease-out;
+  @keyframes floatright {
+    0% {
+      transform: translatex(0px);
+    }
+    50% {
+      transform: translatex(8px);
+    }
+    100% {
+      transform: translatex(0px);
+    }
+  }, animate-floatright {
+    animation: float-right 3s ease-in-out infinite;
+  }
+}
